@@ -66,6 +66,7 @@
 
 | Projeto | O que faz | Stack |
 |---|---|---|
+| [dotnet-csharp-projetos](https://github.com/mateusamauri/dotnet-csharp-projetos) | 7 projetos .NET: do console à Web API com Entity Framework, SQL Server, integração com Azure e testes unitários | C# · .NET 10 · ASP.NET Core · EF Core · Azure · xUnit |
 | [Devops-demo-site](https://github.com/mateusamauri/Devops-demo-site) | Fluxo completo de DevOps: CI/CD, containerização, orquestração e infraestrutura como código | Docker · Kubernetes · GitHub Actions · Terraform |
 | [aws-cloud-lab](https://github.com/mateusamauri/aws-cloud-lab) | Deploy de site estático na AWS com infraestrutura como código e diagrama de arquitetura | AWS S3 · IAM · Terraform |
 | [API-Bancaria](https://github.com/mateusamauri/API-Bancaria) | API REST de contas bancárias com validação de dados e testes | Python · FastAPI · Pydantic · Pytest |
